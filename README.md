@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Loren Lima! 👋
 
-<!--
-**lorenblima09-ai/lorenblima09-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior QA Developer | Python Automation Enthusiast
 
-Here are some ideas to get you started:
+I am a Quality Assurance professional transitioning into the tech industry. I specialize in Python-based automation and AI model evaluation, focusing on creating efficient, bug-free software experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛠️ **Current Focus:** Enhancing my skills in Selenium, Pytest, and API testing.
+- 🎓 **Education:** TripleTen QA Analyst Bootcamp Graduate.
+- 📍 **Location:** Jacksonville, FL.
+- ✉️ **Contact:** [Your LinkedIn Link]
+
+### 🛠️ Tech Stack
+- **Languages:** Python, SQL
+- **Automation:** Selenium WebDriver, Page Object Model (POM)
+- **Tools:** Postman, Jira, GitHub, PyCharm
